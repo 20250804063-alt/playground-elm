@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "after:bump": [
+      "pnpm build",
+      "pnpm pack"
+    ]
+  },
+  "git": {
+    "commitMessage": ":bookmark: Release v${version}"
+  },
+  "github": {
+    "release": true,
+    "assets": [
+      "playground-elm-${version}.tgz"
+    ]
+  },
+  "npm": {
+    "publish": false
+  }
+}
